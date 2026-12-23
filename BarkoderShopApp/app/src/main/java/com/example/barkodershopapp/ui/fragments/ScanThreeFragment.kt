@@ -41,7 +41,7 @@ class ScanThreeFragment : Fragment(), BarkoderResultCallback {
         _binding = FragmentScanThreeBinding.inflate(inflater, container, false)
         binding.bkdView3.config = BarkoderConfig(
             context,
-            "PEmBIohr9EZXgCkySoetbwP4gvOfMcGzgxKPL2X6uqOVL7EGJ4cmhf5j5WSDVkDVoOEcowlOGyJMbrM3DMQmyFpfmE8J8Fc-I7lITXErfWK52VDxXCvYPCPgLX2sIAc9Du6ble1kIKmg8JAXwcrGuJeKGgpyo_FOcXuraHs9NUmkXc-5TqlOTC93SznoT6wcec4NEAV9IhhRCse0L8NcFxSwRmvB3TIkLHjmvIsQt2LlzgSwU7gy9Hpyj9KoPYqdmeNwTdG89ShKpQ7fbXvFokUcjjSQwdfL09AD_-TPb-V5BU_Jd0oQmYxREIC0FZyk"
+            "YOUR_LICENSE_KEY"
         )
         {
             Log.i("LicenseInfo", it.message)
