@@ -1,10 +1,12 @@
 # Barkoder Shopping Cart
 
+> **Archived (December 2026):** this 2024 example is no longer maintained and builds on a 2024 copy of the SDK. For current sample apps in every framework, see [barkoder.com/demo-apps](https://barkoder.com/demo-apps).
+
 ## Overview
 
 “Barkoder Shopping Cart” is an Android application that utilizes the [barKoder Barcode Scanner SDK](https://barkoder.com/barcode-scanner-sdk) to enable users to create and manage product lists efficiently. The application allows users to create products, organize them into lists, and use the barcode scanner to quickly check items off their lists. 
 
-**This app is for demonstration and evaluation purposes of the barKoder SDK. It's not inteded as a production app, rather as a quick-start how-to for the android platform.**
+**This app is for demonstration and evaluation purposes of the barKoder SDK. It is not intended as a production app, rather as a quick-start how-to for the android platform.**
 
 ### [barKoder Barcode Scanner SDK](https://barkoder.com/barcode-scanner-sdk)
 
@@ -17,7 +19,7 @@ The [barKoder Barcode Scanner SDK](https://barkoder.com/barcode-scanner-sdk) wil
 
 Even though the barKoder barcode scanner SDK is a relatively new product, it is already more advanced than other competitor API's. Its robust barcode reading engine can be used to read the content of the most widely used barcodes with lightning fast speed and unprecedented recognition rate:
 
-* 1D - [Codabar](https://barkoder.com/barcode-types/codaba), [Code 11](https://barkoder.com/barcode-types/code-11), [Code 25](https://barkoder.com/barcode-types/code-25), [Code 39](https://barkoder.com/barcode-types/code-39), [Code 93](https://barkoder.com/barcode-types/code-93), [Code 128](https://barkoder.com/barcode-types/code-128), [DotCode](https://barkoder.com/barcode-types/dotcode), [EAN-8](https://barkoder.com/barcode-types/ean-upc-code), [EAN-13](https://barkoder.com/barcode-types/ean-upc-code), [Interleaved 2 of 5](https://barkoder.com/barcode-types/code-25), [ITF-14](https://barkoder.com/barcode-types/code-25), [MSI Plessey](https://barkoder.com/barcode-types/msi-plessey), [Pharmacode](https://barkoder.com/barcode-types/code-32), [Telepen](https://barkoder.com/barcode-types/telepen), [UPC-A](https://barkoder.com/barcode-types/ean-upc-code) & [UPC-E](https://barkoder.com/barcode-types/ean-upc-code)
+* 1D - [Codabar](https://barkoder.com/barcode-types/codabar), [Code 11](https://barkoder.com/barcode-types/code-11), [Code 25](https://barkoder.com/barcode-types/code-25), [Code 39](https://barkoder.com/barcode-types/code-39), [Code 93](https://barkoder.com/barcode-types/code-93), [Code 128](https://barkoder.com/barcode-types/code-128), [DotCode](https://barkoder.com/barcode-types/dotcode), [EAN-8](https://barkoder.com/barcode-types/ean-upc-code), [EAN-13](https://barkoder.com/barcode-types/ean-upc-code), [Interleaved 2 of 5](https://barkoder.com/barcode-types/code-25), [ITF-14](https://barkoder.com/barcode-types/code-25), [MSI Plessey](https://barkoder.com/barcode-types/msi-plessey), [Pharmacode](https://barkoder.com/barcode-types/code-32), [Telepen](https://barkoder.com/barcode-types/telepen), [UPC-A](https://barkoder.com/barcode-types/ean-upc-code) & [UPC-E](https://barkoder.com/barcode-types/ean-upc-code)
 
 * 2D - [Aztec Code](https://barkoder.com/barcode-types/aztec), [Aztec Compact](https://barkoder.com/barcode-types/aztec), [Data Matrix](https://barkoder.com/barcode-types/data-matrix), [PDF417](https://barkoder.com/barcode-types/pdf417), [Micro PDF417](https://barkoder.com/barcode-types/pdf417), [QR Code](https://barkoder.com/barcode-types/qr-code) & [Micro QR Code](https://barkoder.com/barcode-types/qr-code)
 
@@ -33,7 +35,7 @@ The [barKoder SDK](https://barkoder.com/) features multiple algorithms that hand
 
 You can check out our free demo app Barcode Scanner by barKoder available both via [Apple App Store](https://apps.apple.com/us/app/barkoder-scanner/id6443715409?uo=2) & [Google Play Store](https://play.google.com/store/apps/details?id=com.barkoder.demoscanner).
 
-Our SDK is available for varoioius platforms and frameworks. We currently support:
+Our SDK is available for various platforms and frameworks. We currently support:
 
 - Android
 - iOS
@@ -119,3 +121,11 @@ Scan the barcode of each product in the list, and the app will update the status
   </tr>
 </table>
 
+
+## License key
+
+The scanner needs a barKoder license key: put yours where the code says `YOUR_LICENSE_KEY` (in `CurrentListFragment.kt`, `ScanFragment.kt` and `ScanThreeFragment.kt`). A [free trial key](https://barkoder.com/trial) runs 30 days on up to 25 devices. Without a key the SDK still scans, but masks part of each result.
+
+## License
+
+This sample's code is under the MIT license (see `LICENSE`). The barKoder SDK it uses is licensed by barKoder Ltd. under its own terms.
