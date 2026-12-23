@@ -1,5 +1,7 @@
 # Barkoder Shopping Cart
 
+> **Archived (December 2026):** this 2024 example is no longer maintained and builds on a 2024 copy of the SDK. For current sample apps in every framework, see [barkoder.com/demo-apps](https://barkoder.com/demo-apps).
+
 ## Overview
 
 “Barkoder Shopping Cart” is an Android application that utilizes the [barKoder Barcode Scanner SDK](https://barkoder.com/barcode-scanner-sdk) to enable users to create and manage product lists efficiently. The application allows users to create products, organize them into lists, and use the barcode scanner to quickly check items off their lists. 
